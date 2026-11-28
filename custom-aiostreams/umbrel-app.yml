@@ -1,0 +1,27 @@
+manifestVersion: 1
+id: custom-aiostreams
+name: AIOStreams
+tagline: Replace this tagline with your app's tagline
+icon: https://cdn.jsdelivr.net/gh/selfhst/icons@main/webp/matter.webp
+category: Media
+version: "1.0.0"
+port: 3000
+description: >-
+  AIOStreams is a web application that allows users to stream and manage their media content seamlessly. It provides an intuitive interface for organizing, searching, and playing media files from various sources.
+
+developer: Umbrel
+website: https://umbrel.com
+submitter: Umbrel
+submission: https://github.com/getumbrel/umbrel-hello-world-app
+repo: https://github.com/getumbrel/umbrel-hello-world-app
+support: https://github.com/getumbrel/umbrel-hello-world-app/issues
+gallery:
+  - https://i.imgur.com/yyVG0Jb.jpeg
+  - https://i.imgur.com/yyVG0Jb.jpeg
+  - https://i.imgur.com/yyVG0Jb.jpeg
+releaseNotes: >-
+  Add what's new in the latest version of your app here.
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
