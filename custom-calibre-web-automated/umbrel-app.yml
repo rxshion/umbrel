@@ -1,0 +1,85 @@
+manifestVersion: 1
+id: custom-calibre-web-automated
+storage:
+  dataRoot: data
+folderAccess:
+  - id: calibre-library
+    name: Calibre library
+    note: Leave unconnected to keep the library in the app's own storage. Connect a folder with an existing Calibre library to use it, or an empty folder to start a new one.
+    mounts:
+      - service: server
+        targetPath: /calibre-library
+  - id: book-ingest
+    name: Book ingest folder
+    note: Leave unconnected to use the app's own storage. Books added here are imported into your library and then deleted from this folder, so don't use it as a download folder.
+    mounts:
+      - service: server
+        targetPath: /cwa-book-ingest
+environment:
+  - name: TZ
+    services:
+      - server
+    note: IANA time zone for scheduled tasks and log times, such as Europe/London. Leave empty to use UTC.
+  - name: NETWORK_SHARE_MODE
+    services:
+      - server
+    default: "false"
+    options:
+      - "false"
+      - "true"
+    note: Turn on if the ingest folder is on a network share (NFS/SMB). CWA then checks the folder for new books regularly, so books added from other devices are picked up without a restart. Leave off for folders on this Umbrel.
+category: files
+name: Calibre-Web Automated
+version: v4.0.8
+tagline: An automated, all-in-one e-book library
+description: >-
+  Drop in an ebook and it lands on your shelf converted, tidied and ready
+  to read. Calibre-Web Automated builds on Calibre-Web and takes care of
+  the sorting for you.
+
+
+  To connect reader apps over OPDS or sync a Kobo e-reader, first change the default password on your profile page. Then right-click Calibre-Web Automated on your umbrelOS home screen, open Settings and turn off "Require Umbrel login". Your library still needs a Calibre-Web Automated login. Kobo sync is off until you turn it on in the admin settings.
+
+
+  MOBI, AZW3, FB2 and more than 20 other formats become EPUB as they
+  arrive, and common EPUB errors that trip up e-readers are repaired.
+  Prefer MOBI, AZW3, KEPUB or PDF? Choose that instead.
+
+
+  Make a rule, such as every book tagged Gothic, and a magic shelf fills
+  itself with the matches, including books you add later. Duplicates are
+  flagged so you can clear them out, and your cover and metadata edits are
+  saved into EPUB and AZW3 files, not just the library.
+
+
+  Read EPUBs, PDFs and comics in your browser, or email a book to your
+  Kindle or any e-reader with an email address. Sending needs your email
+  provider's SMTP details, which you add in the app.
+
+
+  Already have a Calibre library? Connect its folder in the app's
+  settings. You can connect your own ingest folder there too. Files in the
+  ingest folder are deleted once they're imported, so don't use it as a
+  download folder.
+releaseNotes: ""
+
+developer: Crocodile Sticks
+website: https://github.com/crocodilestick/Calibre-Web-Automated
+dependencies: []
+repo: https://github.com/crocodilestick/Calibre-Web-Automated
+support: https://github.com/crocodilestick/Calibre-Web-Automated/issues
+
+port: 8186
+gallery:
+  - 1.webp
+  - 2.webp
+  - 3.webp
+  - 4.webp
+  - 5.webp
+path: ""
+
+defaultUsername: admin
+defaultPassword: admin123
+
+submitter: telskamp
+submission: https://github.com/getumbrel/umbrel-apps/pull/6189
