@@ -30,7 +30,7 @@ environment:
     note: Turn on if the ingest folder is on a network share (NFS/SMB). CWA then checks the folder for new books regularly, so books added from other devices are picked up without a restart. Leave off for folders on this Umbrel.
 category: files
 name: Calibre-Web Automated
-version: v4.0.8
+version: v5.0.0
 tagline: An automated, all-in-one e-book library
 description: >-
   Drop in an ebook and it lands on your shelf converted, tidied and ready
@@ -61,7 +61,10 @@ description: >-
   settings. You can connect your own ingest folder there too. Files in the
   ingest folder are deleted once they're imported, so don't use it as a
   download folder.
-releaseNotes: ""
+releaseNotes: >-
+  CWA 5.0.0 brings a redesigned web app and backend, faster ingest, and new
+  library and reader features. Before upgrading, back up /config and
+  metadata.db as recommended by upstream.
 
 developer: Crocodile Sticks
 website: https://github.com/crocodilestick/Calibre-Web-Automated
