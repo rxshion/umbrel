@@ -73,6 +73,7 @@ repo: https://github.com/crocodilestick/Calibre-Web-Automated
 support: https://github.com/crocodilestick/Calibre-Web-Automated/issues
 
 port: 8186
+icon: https://raw.githubusercontent.com/crocodilestick/Calibre-Web-Automated/main/public/favicon.ico
 gallery:
   - 1.webp
   - 2.webp

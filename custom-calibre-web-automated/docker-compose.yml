@@ -3,7 +3,7 @@ version: "3.7"
 services:
   app_proxy:
     environment:
-      APP_HOST: calibre-web-automated_server_1
+      APP_HOST: custom-calibre-web-automated_server_1
       APP_PORT: 8083
 
   server:
